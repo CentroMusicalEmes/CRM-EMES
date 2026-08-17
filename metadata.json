@@ -1,0 +1,6 @@
+{
+  "name": "Centro Musical EMES",
+  "description": "Sistema completo de gestão para Centro Musical EMES: alunos, professores, grade de aulas, financeiro, CRM de leads, WhatsApp integrado e inteligência artificial pedagógica.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
